@@ -65,7 +65,7 @@ _Sep 2026 – Present_
 **BSc in Computer Science and Engineering (CSE)**
 *American International University–Bangladesh (AIUB)*
 _Jan 2020 – Sep 2023_
-- **CGPA**: 3.94/4.00
+- **CGPA**: 3.94/4.00 (Magna cum laude)
 - **Thesis**: Detecting Mental Health Conditions using Machine Learning (ML) Techniques.
 - **Achievements**: Magna Cum Laude, Dean’s List (6x), Top 10 in Intra-AIUB Programming Contest.
 
